@@ -15,3 +15,5 @@ dialog .btn{width:100%;margin-top:18px}
 .muestra{padding:22px var(--m);font-size:14px;text-align:center}
 @media(max-width:760px){.cab{padding:14px var(--m)}.cab nav a:not(.ver){display:none}.marca{font-size:16px}.marca img{width:44px;height:44px}.btn{width:100%}dialog{padding:24px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+dialog .cer{margin:16px 0;font-size:16px;line-height:1.45}dialog .cer a{font-weight:600;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
